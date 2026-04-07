@@ -85,11 +85,11 @@ cosmos/
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/cosmos.git
+git clone https://github.com/AnupmaJadhav13/-Cosmos-2D-Real-Time-Virtual-Interaction-Environment.git
 cd cosmos
 
 # Install ALL dependencies (root + backend + frontend)
-npm run install:all
+npm install
 ```
 
 ---
