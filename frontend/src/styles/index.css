@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Custom scrollbar ───────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #070b14; }
+::-webkit-scrollbar-thumb { background: #1a2744; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #00ff88; }
+
+/* ── Canvas container ───────────────────────────────────────────── */
+#cosmos-canvas canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* ── Utility classes ────────────────────────────────────────────── */
+.glass {
+  background: rgba(13, 21, 38, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 255, 136, 0.12);
+}
+
+.glow-green {
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px rgba(0, 136, 255, 0.2);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #00ff88, #0088ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Chat message animation ─────────────────────────────────────── */
+@keyframes messageIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.message-in {
+  animation: messageIn 0.25s ease-out forwards;
+}
+
+/* ── Proximity pulse ring ───────────────────────────────────────── */
+@keyframes proximityPulse {
+  0%   { transform: scale(1);   opacity: 0.6; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+.proximity-pulse {
+  animation: proximityPulse 1.5s ease-out infinite;
+}
+
+/* ── Connection badge flash ─────────────────────────────────────── */
+@keyframes badgeFlash {
+  0%   { background: rgba(0, 255, 136, 0.5); }
+  100% { background: rgba(0, 255, 136, 0.1); }
+}
+.badge-flash {
+  animation: badgeFlash 0.8s ease-out forwards;
+}
